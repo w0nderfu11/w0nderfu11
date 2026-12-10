@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**w0nderfu11/w0nderfu11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./assets/header.svg" alt="Vitalii — w0nderfu11" width="100%">
+</p>
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I've always been interested in understanding things beyond their surface. Software engineering gives me a way to turn that curiosity into something practical.
+
+Understanding why something works is often just as interesting to me as making it work in the first place. I have a particular appreciation for simplicity, thoughtful architecture, and decisions that still make sense long after they were made.
+
+I don't see much value in limiting myself to a particular technology or discipline. My interests evolve over time, and so does the work you'll find here.
+
+Some projects solve practical problems; others are simply the result of following an idea far enough to see where it leads.
